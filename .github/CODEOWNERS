@@ -1,0 +1,5 @@
+# Domyślni właściciele kodu (automatycznie przypisywani do review)
+# W miarę dołączania członków zespołu dopisz tu opiekunów backend/ i frontend/
+
+* @ahalon
+/.github/ @ahalon

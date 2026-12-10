@@ -1,0 +1,42 @@
+name: Nowa funkcjonalność (Feature)
+description: Propozycja nowej funkcji lub usprawnienia w projekcie
+title: "[feat]: "
+labels: ["feature"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Obszar
+      options:
+        - Backend / Scrapery
+        - Frontend
+        - Design (Figma)
+        - QA / Dane
+        - DevOps
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Cel / problem
+      description: Co chcemy osiągnąć i jaką potrzebę studentów UEK to rozwiązuje?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proponowany zakres
+      description: Krótki opis zachowania, endpointów, widoków lub danych.
+    validations:
+      required: true
+  - type: textarea
+    id: dod
+    attributes:
+      label: Kryteria akceptacji (Definition of Done)
+      description: Po czym poznamy, że zadanie jest gotowe do review?
+      value: |
+        - [ ] Implementacja zgodna z zakresem MVP
+        - [ ] Przetestowane lokalnie
+        - [ ] PR zmergowany do `develop` po Code Review
+    validations:
+      required: true
