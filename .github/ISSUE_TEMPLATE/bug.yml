@@ -1,0 +1,46 @@
+name: Zgłoszenie błędu (Bug)
+description: Zgłoś błąd w aplikacji, API lub danych ze scraperów
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Obszar
+      options:
+        - Backend / Scrapery
+        - Frontend
+        - QA / Dane
+        - DevOps
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis błędu
+      description: Co dokładnie nie działa?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kroki reprodukcji
+      description: Jak odtworzyć problem krok po kroku?
+      value: |
+        1. Wejdź na ...
+        2. Kliknij / wywołaj ...
+        3. Zobacz błąd ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Oczekiwane zachowanie
+      description: Jak powinno to działać?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Zrzuty ekranu / logi
+      description: Wklej błędy z konsoli, logi serwera lub screenshot (jeśli dotyczy).

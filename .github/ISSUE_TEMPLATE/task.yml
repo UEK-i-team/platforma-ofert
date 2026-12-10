@@ -1,0 +1,33 @@
+name: Zadanie techniczne / projektowe (Task)
+description: Zadanie konfiguracyjne, projektowe, dokumentacyjne lub badawcze
+title: "[task]: "
+labels: ["chore"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Obszar
+      options:
+        - Backend / Scrapery
+        - Frontend
+        - Design (Figma)
+        - QA / Dane
+        - DevOps / Dokumentacja
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis zadania
+      description: Co należy wykonać?
+    validations:
+      required: true
+  - type: textarea
+    id: dod
+    attributes:
+      label: Kryteria ukończenia (Definition of Done)
+      value: |
+        - [ ] Zadanie wykonane i zweryfikowane
+        - [ ] Dokumentacja / Notion zaktualizowane (jeśli dotyczy)
+    validations:
+      required: true
