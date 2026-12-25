@@ -20,6 +20,13 @@ export default function OfferCard({ offer }: { offer: Offer }) {
       <p>{offer.location}</p>
       <p>{workModeLabels[offer.workMode]}</p>
       <p>{scheduleLabels[offer.schedule]}</p>
+      <ul className="mt-3 flex flex-wrap gap-2">
+        {offer.tags.map((tag) => (
+          <li key={tag} className="rounded-full border px-2 py-1 text-xs">
+            {tag}
+          </li>
+        ))}
+      </ul>
     </article>
   );
 }
