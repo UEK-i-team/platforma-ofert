@@ -1,7 +1,8 @@
 import OfferCard from "@/components/OfferCard";
-import { offers } from "@/data/offers";
+import { getOffers } from "@/data/offers";
 
-export default function Home() {
+export default async function Home() {
+  const offers = await getOffers();
   return (
     <>
       <h1 className="text-2xl font-bold">Oferty</h1>

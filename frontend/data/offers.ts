@@ -85,3 +85,7 @@ export const offers: Offer[] = [
     tags: ["Zarządzanie"],
   },
 ];
+export async function getOffers(): Promise<Offer[]> {
+  await new Promise((resolve) => setTimeout(resolve, 1500));
+  return offers;
+}
