@@ -1,0 +1,200 @@
+{
+  "version": "1.0.0",
+  "source": "UEK plan zajęć + frontend (OfferFilters, OfferList, filterOffers)",
+  "notes": {
+    "majors": "Frontend buduje listę filtrów dynamicznie z offer.tags i filtruje przez exact match (offer.tags.includes(major)).",
+    "workMode_hybrid_rule": "W frontend/lib/filterOffers.ts dla workMode === 'hybrid' wymagane jest dodatkowo offer.location === 'Kraków'."
+  },
+  "majors": [
+    {
+      "id": "informatyka-stosowana",
+      "code": "IS",
+      "name": "Informatyka stosowana",
+      "keywords": [
+        "programista", "developer", "software", "python", "java", "javascript",
+        "typescript", "react", "sql", "devops", "cloud", "qa", "tester", "linux"
+      ]
+    },
+    {
+      "id": "computer-science",
+      "code": "CS",
+      "name": "Computer Science",
+      "keywords": [
+        "software engineer", "backend", "frontend", "fullstack", "data engineer",
+        "algorithms", "machine learning", "ai", "cybersecurity"
+      ]
+    },
+    {
+      "id": "finanse-i-rachunkowosc",
+      "code": "FR",
+      "name": "Finanse i rachunkowość",
+      "keywords": [
+        "księgowość", "księgowy", "accounting", "ap", "ar", "gl", "finanse",
+        "finance", "sprawozdawczość", "sap", "erp", "vat", "cit", "pit"
+      ]
+    },
+    {
+      "id": "rachunkowosc-i-controlling",
+      "code": "RC",
+      "name": "Rachunkowość i controlling",
+      "keywords": [
+        "controlling", "kontroler finansowy", "financial controller", "fp&a",
+        "budżetowanie", "koszty", "rachunkowość zarządcza", "excel"
+      ]
+    },
+    {
+      "id": "audyt-finansowy",
+      "code": "AF/AI",
+      "name": "Audyt finansowy",
+      "keywords": [
+        "audyt", "audit", "audytor", "rewident", "risk", "ryzyko", "big4",
+        "sprawozdania finansowe", "compliance", "sox"
+      ]
+    },
+    {
+      "id": "analityka-gospodarcza",
+      "code": "AG",
+      "name": "Analityka gospodarcza",
+      "keywords": [
+        "analityk", "analyst", "data", "bi", "business intelligence", "power bi",
+        "tableau", "excel", "vba", "sql", "raportowanie", "statystyka"
+      ]
+    },
+    {
+      "id": "data-science",
+      "code": "DS",
+      "name": "Data science w naukach społecznych",
+      "keywords": [
+        "data science", "data scientist", "python", "r", "machine learning",
+        "nlp", "statystyka", "ekonometria", "analiza danych"
+      ]
+    },
+    {
+      "id": "zarzadzanie",
+      "code": "ZA",
+      "name": "Zarządzanie",
+      "keywords": [
+        "project manager", "pm", "koordynator", "asystent", "administracja",
+        "operacje", "operations", "biznes", "management"
+      ]
+    },
+    {
+      "id": "zarzadzanie-projektami",
+      "code": "ZP",
+      "name": "Zarządzanie projektami",
+      "keywords": [
+        "project manager", "pmo", "scrum", "agile", "jira", "harmonogram",
+        "product owner", "koordynator projektu"
+      ]
+    },
+    {
+      "id": "zarzadzanie-zasobami-ludzkimi",
+      "code": "ZZ",
+      "name": "Zarządzanie zasobami ludzkimi",
+      "keywords": [
+        "hr", "rekrutacja", "rekruter", "talent acquisition", "employer branding",
+        "kadry", "płace", "payroll", "onboarding", "l&d"
+      ]
+    },
+    {
+      "id": "marketing-i-komunikacja-rynkowa",
+      "code": "MR",
+      "name": "Marketing i komunikacja rynkowa",
+      "keywords": [
+        "marketing", "social media", "seo", "sem", "google ads", "meta ads",
+        "content", "copywriter", "pr", "brand", "e-commerce"
+      ]
+    },
+    {
+      "id": "ekonomia",
+      "code": "EK",
+      "name": "Ekonomia",
+      "keywords": [
+        "ekonomia", "makroekonomia", "badania rynku", "market research",
+        "konsulting", "consulting", "strategia", "bankowość"
+      ]
+    },
+    {
+      "id": "logistyka",
+      "code": "LG",
+      "name": "Logistyka",
+      "keywords": [
+        "logistyka", "logistics", "supply chain", "łańcuch dostaw", "zakupy",
+        "procurement", "magazyn", "wms", "erp"
+      ]
+    },
+    {
+      "id": "transport-i-spedycja",
+      "code": "TS",
+      "name": "Transport i spedycja",
+      "keywords": [
+        "spedytor", "spedycja", "transport", "tms", "flota", "cargo", "freight"
+      ]
+    },
+    {
+      "id": "prawo",
+      "code": "PR",
+      "name": "Prawo",
+      "keywords": [
+        "prawo", "prawnik", "legal", "kancelaria", "umowy", "compliance",
+        "rodo", "gdpr", "aml", "kyc"
+      ]
+    },
+    {
+      "id": "stosunki-miedzynarodowe",
+      "code": "SM",
+      "name": "Stosunki międzynarodowe",
+      "keywords": [
+        "export", "import", "handel międzynarodowy", "ngo", "dyplomacja",
+        "global", "tłumaczenia", "relacje międzynarodowe"
+      ]
+    }
+  ],
+  "workMode": [
+    {
+      "id": "remote",
+      "label": { "pl": "Zdalnie", "en": "Remote" },
+      "aliases": ["zdalnie", "remote", "100% zdalnie", "home office", "zdalna"]
+    },
+    {
+      "id": "hybrid",
+      "label": { "pl": "Hybrydowo (Kraków)", "en": "Hybrid (Krakow)" },
+      "requiresLocation": "Kraków",
+      "aliases": ["hybrydowo", "hybrid", "praca hybrydowa", "hybrydowa"]
+    },
+    {
+      "id": "onsite",
+      "label": { "pl": "Stacjonarnie", "en": "On-site" },
+      "aliases": ["stacjonarnie", "on-site", "onsite", "office", "w biurze", "stacjonarna"]
+    }
+  ],
+  "schedule": [
+    {
+      "id": "part-time",
+      "label": { "pl": "Niepełny etat", "en": "Part-time" },
+      "aliases": ["part-time", "part time", "pół etatu", "1/2 etatu", "3/4 etatu", "1/4 etatu", "20h", "30h"]
+    },
+    {
+      "id": "full-time",
+      "label": { "pl": "Pełny etat", "en": "Full-time" },
+      "aliases": ["full-time", "full time", "pełny etat", "100%", "40h", "1/1"]
+    },
+    {
+      "id": "flexible",
+      "label": { "pl": "Elastyczny czas pracy", "en": "Flexible hours" },
+      "aliases": ["flexible", "elastyczne godziny", "elastyczny grafik", "zadaniowy", "min. 20h", "min. 16h"]
+    }
+  ],
+  "experienceLevel": [
+    {
+      "id": "intern",
+      "label": { "pl": "Stażysta", "en": "Intern" },
+      "aliases": ["staż", "stażysta", "praktyki", "praktykant", "intern", "internship", "trainee"]
+    },
+    {
+      "id": "junior",
+      "label": { "pl": "Junior", "en": "Junior" },
+      "aliases": ["junior", "młodszy", "entry level", "entry-level", "asystent"]
+    }
+  ]
+}
